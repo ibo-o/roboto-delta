@@ -3,8 +3,40 @@
 	<unicode hex="006A"/>
 	<advance width="500"/>
 	<outline>
-		<component base="jdotless"/>
-		<component base="idot" xOffset="250"/>
+		<contour>
+			<point x="-64" y="-410" type="qcurve"/>
+			<point x="-64" y="-296" type="line"/>
+			<point x="-44" y="-303"/>
+			<point x="29" y="-317"/>
+			<point x="58" y="-317" type="qcurve" smooth="yes"/>
+			<point x="124" y="-317"/>
+			<point x="187" y="-230"/>
+			<point x="187" y="-130" type="qcurve" smooth="yes"/>
+			<point x="187" y="1052" type="line"/>
+			<point x="313" y="1052" type="line"/>
+			<point x="313" y="-90" type="line" smooth="yes"/>
+			<point x="313" y="-282"/>
+			<point x="201" y="-436"/>
+			<point x="83" y="-436" type="qcurve" smooth="yes"/>
+			<point x="48" y="-436"/>
+			<point x="-39" y="-419"/>
+		</contour>
+		<contour>
+			<point x="168.6276595745" y="1337.0212765957" type="qcurve" smooth="yes"/>
+			<point x="168.6276595745" y="1369.8404255319"/>
+			<point x="211.1489361702" y="1415.0425531915"/>
+			<point x="250" y="1415.0425531915" type="qcurve" smooth="yes"/>
+			<point x="288.8510638298" y="1415.0425531915"/>
+			<point x="331.3723404255" y="1369.8404255319"/>
+			<point x="331.3723404255" y="1337.0212765957" type="qcurve" smooth="yes"/>
+			<point x="331.3723404255" y="1304.2021276596"/>
+			<point x="288.8510638298" y="1259"/>
+			<point x="250" y="1259" type="qcurve" smooth="yes"/>
+			<point x="211.1489361702" y="1259"/>
+			<point x="168.6276595745" y="1304.2021276596"/>
+		</contour>
 	</outline>
 	<anchor name="top" x="250" y="1052"/>
+	<anchor name="bottom" x="280" y="-436"/>
+	<anchor name="_top" x="250" y="1052"/>
 </glyph>
